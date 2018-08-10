@@ -2,6 +2,6 @@
 ## sub
 ### trial one 
 ## heading
-### item one
-### item two
-### item three
+*item one
+*item two
+*item three
